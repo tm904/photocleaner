@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhotoCleaner — Swipe &amp; Clean Photos and Videos on iPhone</title>
+  <meta name="description" content="Declutter your camera roll swipe by swipe. Keep favorites, review marked items before deletion, and free up storage — 100% private and on-device.">
+  <link rel="icon" href="./images/icon.png">
+  <link rel="apple-touch-icon" href="./images/icon.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="./">PhotoCleaner</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="./support/">Support &amp; FAQ</a>
+      <a href="./privacy/">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section aria-labelledby="app-name">
+        <h1 id="app-name">PhotoCleaner</h1>
+        <p class="lead">
+          Declutter your camera roll without distractions.
+          Swipe right to keep photos and videos, swipe left to mark them for review,
+          and confirm every deletion yourself — 100% private and on-device.
+        </p>
+        <p class="meta">
+          For iPhone · Version 1.0 · Free
+          <!-- Replace with App Store link once live:
+          · <a href="https://apps.apple.com/app/idYOUR_APP_ID">Download on the App Store</a>
+          -->
+        </p>
+      </section>
+    </div>
+
+    <div class="screenshots" aria-label="App screenshots">
+      <div class="shot-grid">
+        <figure>
+          <img src="./images/swipe-sort.jpg" width="640" height="1391" alt="PhotoCleaner swipe sorting view showing photo preview with undo, mark for deletion, and keep buttons">
+          <figcaption>Swipe to sort</figcaption>
+        </figure>
+        <figure>
+          <img src="./images/trash-review.jpg" width="640" height="1391" alt="PhotoCleaner trash review queue showing marked photos with one-tap restore before deletion">
+          <figcaption>Safe review queue</figcaption>
+        </figure>
+        <figure>
+          <img src="./images/settings-stats.jpg" width="640" height="1391" alt="PhotoCleaner settings showing sorting modes, timeframe filters, local storage stats, and language switch">
+          <figcaption>Filters &amp; local stats</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <section id="features" class="section">
+        <h2>What makes PhotoCleaner different</h2>
+        <ul class="plain-list">
+          <li><strong>Fast swipe triage:</strong> Review both photos and videos one by one, including built-in video playback.</li>
+          <li><strong>Instant undo:</strong> Swiped too fast? Step back immediately with one tap.</li>
+          <li><strong>Three sorting modes:</strong> Browse newest first, oldest first, or in shuffled random order.</li>
+          <li><strong>Date-range filters:</strong> Focus on All Time, the last 30 Days, 1 Year, or a custom date range in Random mode.</li>
+          <li><strong>Safe review queue:</strong> Marked items wait in a clean grid where you can restore individual shots or keep all before anything is removed.</li>
+          <li><strong>Apple Photos safety net:</strong> Confirmed deletions move to your iPhone’s <em>Recently Deleted</em> album first (recoverable for 30 days).</li>
+          <li><strong>Local statistics:</strong> Track storage saved alongside total photos and videos cleaned up.</li>
+          <li><strong>Bilingual UI:</strong> Switch directly between English and German inside Settings.</li>
+        </ul>
+      </section>
+
+      <section id="privacy" class="section">
+        <h2>Privacy by design</h2>
+        <ul class="plain-list">
+          <li><strong>100% on-device:</strong> Runs locally on your iPhone using Apple’s PhotoKit framework.</li>
+          <li><strong>No account, no cloud, no ads:</strong> Nothing is uploaded, and there are no tracking or analytics SDKs.</li>
+          <li><strong>You stay in control:</strong> Nothing is deleted behind your back — you review and confirm every deletion batch.</li>
+        </ul>
+        <p style="margin-top: 16px;">
+          Read the full <a href="./privacy/">Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section id="faq" class="section">
+        <h2>Frequently asked questions</h2>
+
+        <div class="faq-item">
+          <h3>Are photos deleted immediately when I swipe left?</h3>
+          <p>
+            No. Swiping left only places the photo or video into the in-app review queue.
+            You inspect all marked items in a grid and confirm deletion manually.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Can I recover photos after confirming deletion?</h3>
+          <p>
+            Yes. Confirmed items are moved to Apple Photos’ system <strong>Recently Deleted</strong> album,
+            where iOS keeps them for 30 days before permanent removal.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Why does PhotoCleaner ask for Photo Library access?</h3>
+          <p>
+            PhotoKit read/write permission is needed locally on your iPhone to display your photos and videos
+            and to move confirmed items to Apple Photos’ Recently Deleted album.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Are my photos uploaded anywhere?</h3>
+          <p>
+            Never. PhotoCleaner has no backend servers, no user accounts, and no cloud uploads —
+            all browsing, sorting, and statistics stay strictly on your device.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Does it work with videos too?</h3>
+          <p>
+            Yes. Videos appear right alongside photos in the swipe deck with built-in playback so you can check clips before deciding.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>How do sorting modes and date filters work?</h3>
+          <p>
+            Open Settings to switch between Newest, Oldest, and Random order. In Random mode you can also filter
+            by All Time, 30 Days, 1 Year, or a custom date range and reshuffle anytime.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Need help or have feedback?</h3>
+          <p>
+            Visit the <a href="./support/">Support page</a> or email
+            <a href="mailto:photocleaner@thomas-meyer.tech">photocleaner@thomas-meyer.tech</a>.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Thomas Meyer</span>
+    <div class="footer-links">
+      <a href="./support/">Support</a>
+      <a href="./privacy/">Privacy</a>
+      <a href="mailto:photocleaner@thomas-meyer.tech">photocleaner@thomas-meyer.tech</a>
+    </div>
+  </footer>
+</body>
+</html>
